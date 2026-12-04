@@ -1,0 +1,149 @@
+{
+  "cup_year": 2018,
+  "host_country": "RUS",
+  "host_name": "Rússia",
+  "teams": [
+    {
+      "team_code": "FRA",
+      "team_name": "França",
+      "stickers": [
+        { "sticker_number": "01", "player_name": "Hugo Lloris", "category": "comum" },
+        { "sticker_number": "02", "player_name": "Benjamin Pavard", "category": "comum" },
+        { "sticker_number": "03", "player_name": "Presnel Kimpembe", "category": "comum" },
+        { "sticker_number": "04", "player_name": "Raphael Varane", "category": "comum" },
+        { "sticker_number": "05", "player_name": "Samuel Umtiti", "category": "comum" },
+        { "sticker_number": "06", "player_name": "Paul Pogba", "category": "comum" },
+        { "sticker_number": "07", "player_name": "Antoine Griezmann", "category": "comum" },
+        { "sticker_number": "08", "player_name": "Thomas Lemar", "category": "comum" },
+        { "sticker_number": "09", "player_name": "Olivier Giroud", "category": "comum" },
+        { "sticker_number": "10", "player_name": "Kylian Mbappe", "category": "comum" },
+        { "sticker_number": "11", "player_name": "Ousmane Dembele", "category": "comum" },
+        { "sticker_number": "12", "player_name": "Steve Mandanda", "category": "comum" },
+        { "sticker_number": "13", "player_name": "N'Golo Kante", "category": "comum" },
+        { "sticker_number": "14", "player_name": "Blaise Matuidi", "category": "comum" },
+        { "sticker_number": "15", "player_name": "Steven Nzonzi", "category": "comum" },
+        { "sticker_number": "16", "player_name": "Alphonse Areola", "category": "comum" },
+        { "sticker_number": "17", "player_name": "Adil Rami", "category": "comum" },
+        { "sticker_number": "18", "player_name": "Djibril Sidibe", "category": "comum" }
+      ]
+    },
+    {
+      "team_code": "CRO",
+      "team_name": "Croácia",
+      "stickers": [
+        { "sticker_number": "01", "player_name": "Danijel Subasic", "category": "comum" },
+        { "sticker_number": "02", "player_name": "Sime Vrsaljko", "category": "comum" },
+        { "sticker_number": "03", "player_name": "Ivan Strinic", "category": "comum" },
+        { "sticker_number": "04", "player_name": "Ivan Perisic", "category": "comum" },
+        { "sticker_number": "05", "player_name": "Dejan Lovren", "category": "comum" },
+        { "sticker_number": "06", "player_name": "Domagoj Vida", "category": "comum" },
+        { "sticker_number": "07", "player_name": "Ivan Rakitic", "category": "comum" },
+        { "sticker_number": "08", "player_name": "Mateo Kovacic", "category": "comum" },
+        { "sticker_number": "09", "player_name": "Andrej Kramaric", "category": "comum" },
+        { "sticker_number": "10", "player_name": "Luka Modric", "category": "comum" },
+        { "sticker_number": "11", "player_name": "Marcelo Brozovic", "category": "comum" },
+        { "sticker_number": "12", "player_name": "Lovre Kalinic", "category": "comum" },
+        { "sticker_number": "13", "player_name": "Tin Jedvaj", "category": "comum" },
+        { "sticker_number": "14", "player_name": "Filip Bradaric", "category": "comum" },
+        { "sticker_number": "15", "player_name": "Duje Caleta-Car", "category": "comum" },
+        { "sticker_number": "16", "player_name": "Antonio Mirante", "category": "comum" },
+        { "sticker_number": "17", "player_name": "Mario Mandzukic", "category": "comum" },
+        { "sticker_number": "18", "player_name": "Josip Pivaric", "category": "comum" }
+      ]
+    },
+    {
+      "team_code": "BRA",
+      "team_name": "Brasil",
+      "stickers": [
+        { "sticker_number": "01", "player_name": "Alisson", "category": "comum" },
+        { "sticker_number": "02", "player_name": "Thiago Silva", "category": "comum" },
+        { "sticker_number": "03", "player_name": "Miranda", "category": "comum" },
+        { "sticker_number": "04", "player_name": "Pedro Geromel", "category": "comum" },
+        { "sticker_number": "05", "player_name": "Casemiro", "category": "comum" },
+        { "sticker_number": "06", "player_name": "Filipe Luis", "category": "comum" },
+        { "sticker_number": "07", "player_name": "Douglas Costa", "category": "comum" },
+        { "sticker_number": "08", "player_name": "Renato Augusto", "category": "comum" },
+        { "sticker_number": "09", "player_name": "Gabriel Jesus", "category": "comum" },
+        { "sticker_number": "10", "player_name": "Neymar", "category": "comum" },
+        { "sticker_number": "11", "player_name": "Philippe Coutinho", "category": "comum" },
+        { "sticker_number": "12", "player_name": "Cassio", "category": "comum" },
+        { "sticker_number": "13", "player_name": "Marquinhos", "category": "comum" },
+        { "sticker_number": "14", "player_name": "Danilo", "category": "comum" },
+        { "sticker_number": "15", "player_name": "Paulinho", "category": "comum" },
+        { "sticker_number": "16", "player_name": "Fagner", "category": "comum" },
+        { "sticker_number": "17", "player_name": "Fred", "category": "comum" },
+        { "sticker_number": "18", "player_name": "Roberto Firmino", "category": "comum" }
+      ]
+    },
+    {
+      "team_code": "ARG",
+      "team_name": "Argentina",
+      "stickers": [
+        { "sticker_number": "01", "player_name": "Willy Caballero", "category": "comum" },
+        { "sticker_number": "02", "player_name": "Gabriel Mercado", "category": "comum" },
+        { "sticker_number": "03", "player_name": "Nicolas Tagliafico", "category": "comum" },
+        { "sticker_number": "04", "player_name": "Cristian Ansaldi", "category": "comum" },
+        { "sticker_number": "05", "player_name": "Lucas Biglia", "category": "comum" },
+        { "sticker_number": "06", "player_name": "Ever Banega", "category": "comum" },
+        { "sticker_number": "07", "player_name": "Angel Di Maria", "category": "comum" },
+        { "sticker_number": "08", "player_name": "Enzo Perez", "category": "comum" },
+        { "sticker_number": "09", "player_name": "Gonzalo Higuain", "category": "comum" },
+        { "sticker_number": "10", "player_name": "Lionel Messi", "category": "comum" },
+        { "sticker_number": "11", "player_name": "Sergio Aguero", "category": "comum" },
+        { "sticker_number": "12", "player_name": "Franco Armani", "category": "comum" },
+        { "sticker_number": "13", "player_name": "Maxi Meza", "category": "comum" },
+        { "sticker_number": "14", "player_name": "Javier Mascherano", "category": "comum" },
+        { "sticker_number": "15", "player_name": "Nicolas Otamendi", "category": "comum" },
+        { "sticker_number": "16", "player_name": "Marcos Rojo", "category": "comum" },
+        { "sticker_number": "17", "player_name": "Marcos Acuna", "category": "comum" },
+        { "sticker_number": "18", "player_name": "Cristian Pavon", "category": "comum" }
+      ]
+    }
+  ],
+  "extras_legends": [
+    {
+      "team_code": "FRA",
+      "base": [
+        { "number": 1, "player_name": "Zidane", "category": "extra_base" },
+        { "number": 2, "player_name": "Platini", "category": "extra_base" },
+        { "number": 3, "player_name": "Henry", "category": "extra_base" },
+        { "number": 4, "player_name": "Deschamps", "category": "extra_base" },
+        { "number": 5, "player_name": "Barthez", "category": "extra_base" }
+      ],
+      "bronze": [
+        { "number": 1, "player_name": "Mbappe", "category": "extra_bronze" },
+        { "number": 2, "player_name": "Griezmann", "category": "extra_bronze" },
+        { "number": 3, "player_name": "Kante", "category": "extra_bronze" }
+      ],
+      "prata": [
+        { "number": 1, "player_name": "Zidane 1998", "category": "extra_prata" },
+        { "number": 2, "player_name": "Henry 2000", "category": "extra_prata" }
+      ],
+      "ouro": [
+        { "number": 1, "player_name": "Zidane Final 1998", "category": "extra_ouro" }
+      ]
+    },
+    {
+      "team_code": "BRA",
+      "base": [
+        { "number": 1, "player_name": "Pelé", "category": "extra_base" },
+        { "number": 2, "player_name": "Garrincha", "category": "extra_base" },
+        { "number": 3, "player_name": "Zico", "category": "extra_base" },
+        { "number": 4, "player_name": "Romário", "category": "extra_base" },
+        { "number": 5, "player_name": "Ronaldo", "category": "extra_base" }
+      ],
+      "bronze": [
+        { "number": 1, "player_name": "Rivaldo", "category": "extra_bronze" },
+        { "number": 2, "player_name": "Ronaldinho", "category": "extra_bronze" },
+        { "number": 3, "player_name": "Neymar", "category": "extra_bronze" }
+      ],
+      "prata": [
+        { "number": 1, "player_name": "Cafu", "category": "extra_prata" },
+        { "number": 2, "player_name": "Roberto Carlos", "category": "extra_prata" }
+      ],
+      "ouro": [
+        { "number": 1, "player_name": "Pelé 1970", "category": "extra_ouro" }
+      ]
+    }
+  ]
+}

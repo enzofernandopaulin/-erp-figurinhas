@@ -1,0 +1,149 @@
+{
+  "cup_year": 2026,
+  "host_country": "FWC",
+  "host_name": "EUA / Canadá / México",
+  "teams": [
+    {
+      "team_code": "FWC",
+      "team_name": "Future World Cup 2026",
+      "stickers": [
+        { "sticker_number": "01", "player_name": "Trophy 2026", "category": "comum" },
+        { "sticker_number": "02", "player_name": "Official Ball 2026", "category": "comum" },
+        { "sticker_number": "03", "player_name": "Mascot 2026", "category": "comum" },
+        { "sticker_number": "04", "player_name": "Stadium New York", "category": "comum" },
+        { "sticker_number": "05", "player_name": "Stadium Los Angeles", "category": "comum" },
+        { "sticker_number": "06", "player_name": "Stadium Mexico City", "category": "comum" },
+        { "sticker_number": "07", "player_name": "Stadium Toronto", "category": "comum" },
+        { "sticker_number": "08", "player_name": "Stadium Vancouver", "category": "comum" },
+        { "sticker_number": "09", "player_name": "Stadium Dallas", "category": "comum" },
+        { "sticker_number": "10", "player_name": "Stadium Atlanta", "category": "comum" },
+        { "sticker_number": "11", "player_name": "Stadium Houston", "category": "comum" },
+        { "sticker_number": "12", "player_name": "Stadium Miami", "category": "comum" },
+        { "sticker_number": "13", "player_name": "Stadium Seattle", "category": "comum" },
+        { "sticker_number": "14", "player_name": "Stadium San Francisco", "category": "comum" },
+        { "sticker_number": "15", "player_name": "Stadium Boston", "category": "comum" },
+        { "sticker_number": "16", "player_name": "Stadium Philadelphia", "category": "comum" },
+        { "sticker_number": "17", "player_name": "Stadium Kansas City", "category": "comum" },
+        { "sticker_number": "18", "player_name": "Stadium Monterrey", "category": "comum" }
+      ]
+    },
+    {
+      "team_code": "USA",
+      "team_name": "Estados Unidos",
+      "stickers": [
+        { "sticker_number": "01", "player_name": "Matt Turner", "category": "comum" },
+        { "sticker_number": "02", "player_name": "Sergino Dest", "category": "comum" },
+        { "sticker_number": "03", "player_name": "Walker Zimmerman", "category": "comum" },
+        { "sticker_number": "04", "player_name": "Tyler Adams", "category": "comum" },
+        { "sticker_number": "05", "player_name": "Antonee Robinson", "category": "comum" },
+        { "sticker_number": "06", "player_name": "Yunus Musah", "category": "comum" },
+        { "sticker_number": "07", "player_name": "Giovanni Reyna", "category": "comum" },
+        { "sticker_number": "08", "player_name": "Weston McKennie", "category": "comum" },
+        { "sticker_number": "09", "player_name": "Jesus Ferreira", "category": "comum" },
+        { "sticker_number": "10", "player_name": "Christian Pulisic", "category": "comum" },
+        { "sticker_number": "11", "player_name": "Brenden Aaronson", "category": "comum" },
+        { "sticker_number": "12", "player_name": "Ethan Horvath", "category": "comum" },
+        { "sticker_number": "13", "player_name": "Tim Ream", "category": "comum" },
+        { "sticker_number": "14", "player_name": "Luca de la Torre", "category": "comum" },
+        { "sticker_number": "15", "player_name": "Aaron Long", "category": "comum" },
+        { "sticker_number": "16", "player_name": "Shaq Moore", "category": "comum" },
+        { "sticker_number": "17", "player_name": "Malik Tillman", "category": "comum" },
+        { "sticker_number": "18", "player_name": "Ricardo Pepi", "category": "comum" }
+      ]
+    },
+    {
+      "team_code": "MEX",
+      "team_name": "México",
+      "stickers": [
+        { "sticker_number": "01", "player_name": "Guillermo Ochoa", "category": "comum" },
+        { "sticker_number": "02", "player_name": "Jorge Sanchez", "category": "comum" },
+        { "sticker_number": "03", "player_name": "Cesar Montes", "category": "comum" },
+        { "sticker_number": "04", "player_name": "Edson Alvarez", "category": "comum" },
+        { "sticker_number": "05", "player_name": "Johan Vasquez", "category": "comum" },
+        { "sticker_number": "06", "player_name": "Luis Chavez", "category": "comum" },
+        { "sticker_number": "07", "player_name": "Luis Romo", "category": "comum" },
+        { "sticker_number": "08", "player_name": "Carlos Rodriguez", "category": "comum" },
+        { "sticker_number": "09", "player_name": "Raul Jimenez", "category": "comum" },
+        { "sticker_number": "10", "player_name": "Alexis Vega", "category": "comum" },
+        { "sticker_number": "11", "player_name": "Hirving Lozano", "category": "comum" },
+        { "sticker_number": "12", "player_name": "Alfredo Talavera", "category": "comum" },
+        { "sticker_number": "13", "player_name": "Guillermo Ochoa", "category": "comum" },
+        { "sticker_number": "14", "player_name": "Erik Lira", "category": "comum" },
+        { "sticker_number": "15", "player_name": "Israel Reyes", "category": "comum" },
+        { "sticker_number": "16", "player_name": "Jesus Gallardo", "category": "comum" },
+        { "sticker_number": "17", "player_name": "Orbelin Pineda", "category": "comum" },
+        { "sticker_number": "18", "player_name": "Uriel Antuna", "category": "comum" }
+      ]
+    },
+    {
+      "team_code": "CAN",
+      "team_name": "Canadá",
+      "stickers": [
+        { "sticker_number": "01", "player_name": "Milan Borjan", "category": "comum" },
+        { "sticker_number": "02", "player_name": "Alistair Johnston", "category": "comum" },
+        { "sticker_number": "03", "player_name": "Sam Adekugbe", "category": "comum" },
+        { "sticker_number": "04", "player_name": "Kamal Miller", "category": "comum" },
+        { "sticker_number": "05", "player_name": "Stephen Eustaquio", "category": "comum" },
+        { "sticker_number": "06", "player_name": "Tajon Buchanan", "category": "comum" },
+        { "sticker_number": "07", "player_name": "Stephen Eustaquio", "category": "comum" },
+        { "sticker_number": "08", "player_name": "Jonathan Osorio", "category": "comum" },
+        { "sticker_number": "09", "player_name": "Cyle Larin", "category": "comum" },
+        { "sticker_number": "10", "player_name": "Jonathan David", "category": "comum" },
+        { "sticker_number": "11", "player_name": "Alphonso Davies", "category": "comum" },
+        { "sticker_number": "12", "player_name": "Dayne St. Clair", "category": "comum" },
+        { "sticker_number": "13", "player_name": "Derek Cornelius", "category": "comum" },
+        { "sticker_number": "14", "player_name": "Jacob Shaffelburg", "category": "comum" },
+        { "sticker_number": "15", "player_name": "Moise Bombito", "category": "comum" },
+        { "sticker_number": "16", "player_name": "Maxime Crepeau", "category": "comum" },
+        { "sticker_number": "17", "player_name": "Liam Millar", "category": "comum" },
+        { "sticker_number": "18", "player_name": "Junior Hoilett", "category": "comum" }
+      ]
+    }
+  ],
+  "extras_legends": [
+    {
+      "team_code": "USA",
+      "base": [
+        { "number": 1, "player_name": "Landon Donovan", "category": "extra_base" },
+        { "number": 2, "player_name": "Clint Dempsey", "category": "extra_base" },
+        { "number": 3, "player_name": "Tim Howard", "category": "extra_base" },
+        { "number": 4, "player_name": "Brian McBride", "category": "extra_base" },
+        { "number": 5, "player_name": "Claudio Reyna", "category": "extra_base" }
+      ],
+      "bronze": [
+        { "number": 1, "player_name": "Pulisic 2026", "category": "extra_bronze" },
+        { "number": 2, "player_name": "Reyna 2026", "category": "extra_bronze" },
+        { "number": 3, "player_name": "Musah 2026", "category": "extra_bronze" }
+      ],
+      "prata": [
+        { "number": 1, "player_name": "Donovan 2010", "category": "extra_prata" },
+        { "number": 2, "player_name": "Dempsey 2014", "category": "extra_prata" }
+      ],
+      "ouro": [
+        { "number": 1, "player_name": "Donovan WC 2010", "category": "extra_ouro" }
+      ]
+    },
+    {
+      "team_code": "MEX",
+      "base": [
+        { "number": 1, "player_name": "Hugo Sanchez", "category": "extra_base" },
+        { "number": 2, "player_name": "Rafael Marquez", "category": "extra_base" },
+        { "number": 3, "player_name": "Jared Borgetti", "category": "extra_base" },
+        { "number": 4, "player_name": "Cuauhtemoc Blanco", "category": "extra_base" },
+        { "number": 5, "player_name": "Guillermo Ochoa", "category": "extra_base" }
+      ],
+      "bronze": [
+        { "number": 1, "player_name": "Lozano 2026", "category": "extra_bronze" },
+        { "number": 2, "player_name": "Jimenez 2026", "category": "extra_bronze" },
+        { "number": 3, "player_name": "Alvarez 2026", "category": "extra_bronze" }
+      ],
+      "prata": [
+        { "number": 1, "player_name": "Marquez 2010", "category": "extra_prata" },
+        { "number": 2, "player_name": "Sanchez 1998", "category": "extra_prata" }
+      ],
+      "ouro": [
+        { "number": 1, "player_name": "Hugo Sanchez Lenda", "category": "extra_ouro" }
+      ]
+    }
+  ]
+}
